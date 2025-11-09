@@ -1,4 +1,4 @@
-package in.learnzest.LearnZest;
+package in.learnzest.LearnZestBackendService;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
